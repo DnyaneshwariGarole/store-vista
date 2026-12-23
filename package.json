@@ -1,0 +1,14 @@
+{
+  "name": "storevista",
+  "version": "1.0.0",
+  "description": "StoreVista - Smart Store Rating and Management Platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n BACKEND,FRONTEND -c auto \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}
